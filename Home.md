@@ -11,3 +11,5 @@ A Perl distribution that reads MaxMind DB files and maps IP addresses to locatio
 
 - [Documentation](https://metacpan.org/pod/Geo::Location::IP)
 - [Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/perl-Geo-Location-IP)
+  - [dbip-asn-lite](https://build.opensuse.org/package/show/home:voegelas/dbip-asn-lite)
+  - [dbip-country-lite](https://build.opensuse.org/package/show/home:voegelas/dbip-country-lite)
